@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Tlias
+#配置数据库的链接信息
+  datasource:
+    url: jdbc:mysql://localhost:3306/tlias
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+
+#mybatis的配置信息
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  mappers-locations: classpath:mapper/*.xml
+
